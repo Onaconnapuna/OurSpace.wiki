@@ -1,4 +1,4 @@
-###Users Table 
+###Users  
 
 | column name    | data type | details                   |
 |----------------|-----------|---------------------------|
@@ -9,7 +9,7 @@
 
 Users do not need to have a unique username to view the site
 
-###Comments Table
+###Comments 
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
