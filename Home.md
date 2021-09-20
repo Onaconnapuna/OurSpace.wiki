@@ -4,3 +4,5 @@ Welcome to the facebook_clone wiki!
 
 1. [MVP List](https://github.com/Onaconnapuna/facebook_clone/wiki/MVP-List)
 2. [Schema](https://github.com/Onaconnapuna/facebook_clone/wiki/Schema)
+3. [Sample State](https://github.com/Onaconnapuna/facebook_clone/wiki/Sample-State)
+
