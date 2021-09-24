@@ -24,12 +24,11 @@
     users: {
       1: {
         id: 1,
-        username: "Random User1",       
+        username: "Random User1"      
       },
       2: {
         id: 25,
-        username: "Random User 2",
-        
+        username: "Random User 2"
       }
     },
     comments: {
