@@ -36,8 +36,7 @@
            id: 1,
            postId: 1,
            userId: 1,
-	   body: "Awesome Post"
-        }
+	   body: "Awesome Post"}
     }
     likes: {
         1: {
