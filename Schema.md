@@ -38,3 +38,5 @@ Comments are made by users and are on posts
 | id          | integer   | null false, primary key     |
 | user_id     | string    | null false                  |
 | poster _id  | string    | null false,                 |
+| title  | string    |                  |
+| body  | string    | null false,                 |
