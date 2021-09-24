@@ -1,15 +1,19 @@
-###Users  
+### Users  
+| column name         | data type | details                      |
+|---------------------|-----------|------------------------------|
+| email               | string    | null fals, unique true      |
+| username            | string    | null false,                  |
+| password_digest     | string    | null false,                  |
+| session_token       | string    | null false, unique true      |
+| profile_picture     | string    | null false                   |
+| friends             | string    | null false, array default [] |
+| relationship_status | string    |                              |
 
-| column name    | data type | details                   |
-|----------------|-----------|---------------------------|
-| id             | integer   | not null, primary key     |
-| username       | string    | not null                  |
-| password_diges | string    | not null                  |
-| session_token  | string    | not null, indexed, unique |
+Users do not need to have a unique username to view the site;
+If a profile picture is not uploaded at sign up, a default will be applied
+Users will have many posts 
 
-Users do not need to have a unique username to view the site
-
-###Comments 
+### Comments 
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
@@ -19,14 +23,13 @@ Users do not need to have a unique username to view the site
 
 Comments are made by users and are on posts
 
-### Profile
+### Likes 
 
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| user_id     | string    | not null, unique          |
-
-Users can only have one profile
+| column     | data_type | details    |
+|------------|-----------|------------|
+| user_id    | integer   | null false |
+| post_id    | integer   |            |
+| comment_id | integer   |            |
 
 ### Posts 
 
@@ -34,6 +37,4 @@ Users can only have one profile
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | user_id     | string    | not null                  |
-| profile_id  | string    | not null, indexed, unique |
-
-Users can make posts
+| poster _id  | string    | not null,                 |
