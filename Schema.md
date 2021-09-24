@@ -1,7 +1,7 @@
 ### Users  
 | column name         | data type | details                      |
 |---------------------|-----------|------------------------------|
-| email               | string    | null fals, unique true      |
+| email               | string    | null false, unique true      |
 | username            | string    | null false,                  |
 | password_digest     | string    | null false,                  |
 | session_token       | string    | null false, unique true      |
@@ -17,9 +17,9 @@ Users will have many posts
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| user_id     | string    | not null, unique          |
-| profile_id  | string    | not null, indexed, unique |
+| user_id     | string    | null false, unique          |
+| post_id     | string    | null false, indexed, unique |
+| parrent_comment_id | integer   |           |
 
 Comments are made by users and are on posts
 
@@ -35,6 +35,6 @@ Comments are made by users and are on posts
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| user_id     | string    | not null                  |
-| poster _id  | string    | not null,                 |
+| id          | integer   | null false, primary key     |
+| user_id     | string    | null false                  |
+| poster _id  | string    | null false,                 |
