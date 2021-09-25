@@ -1,3 +1,4 @@
+```
 {
   entities: {
     posts: {
@@ -23,12 +24,15 @@
     users: {
       1: {
         id: 1,
-        username: "Random User1",       
+        username: "Random User1", 
+        friends: [],
+        relationshipStatus: 'Single'
       },
       2: {
         id: 25,
         username: "Random User 2",
-        
+        friends: []
+        relationshipStatus: 'Married
       }
     },
     comments: {
@@ -44,7 +48,6 @@
            id: 1, 
            userId: 2,
            postId: 1
-
         }
     }
   },
@@ -57,3 +60,4 @@
   },
   session: { currentUserId: 1 }
 }
+```
