@@ -1,5 +1,8 @@
 Welcome to the facebook_clone wiki!
 
+# Link to the app 
+[OurSpace](https://our-space-facebook-clone.herokuapp.com/#/)
+
 # Facebook Clone Design Documents
 
 1. [MVP List](https://github.com/Onaconnapuna/facebook_clone/wiki/MVP-List)
