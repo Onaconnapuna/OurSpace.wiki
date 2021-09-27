@@ -17,8 +17,8 @@ Users will have many posts
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
-| user_id     | string    | null false, unique          |
-| post_id     | string    | null false, indexed, unique |
+| user_id     | integer    | null false         |
+| post_id     | integer    | null false |
 | parrent_comment_id | integer   |           |
 
 Comments are made by users and are on posts
