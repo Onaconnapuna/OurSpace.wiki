@@ -37,7 +37,15 @@ Comments are made by users and are on posts
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | null false, primary key     |
-| user_id     | string    | null false                  |
-| poster _id  | string    | null false                 |
+| user_id     | integer   | null false                  |
+| poster _id  | integer   | null false                 |
 | title  | string    |                  |
 | body  | text    | null false               |
+
+
+### Friendships
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| user_id          | integer   | null false    |
+| friend_id     | integer   | null false                  |
