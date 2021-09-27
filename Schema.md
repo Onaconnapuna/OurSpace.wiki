@@ -6,7 +6,6 @@
 | password_digest     | string    | null false,                  |
 | session_token       | string    | null false, unique true      |
 | profile_picture     | string    | null false                   |
-| friends             | string    | null false, array default [] |
 | relationship_status | string    |                              |
 
 Users do not need to have a unique username to view the site;
