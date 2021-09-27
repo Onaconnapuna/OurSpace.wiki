@@ -20,6 +20,7 @@ Users will have many posts
 | user_id     | integer    | null false         |
 | post_id     | integer    | null false |
 | parrent_comment_id | integer   |           |
+| body         | text| null false
 
 Comments are made by users and are on posts
 
